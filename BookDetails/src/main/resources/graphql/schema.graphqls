@@ -1,0 +1,29 @@
+type Query {
+  bookById(id: ID): Book
+  authorById(id: String): Author
+  categoryById(id: String): Category
+}
+
+type Mutation {
+  addBook(id: String!, name: String!, pageCount: Int!, authorId: String!, categoryId: String!): Book
+}
+
+type Book {
+  id: ID
+  name: String
+  pageCount: Int
+  author: Author
+  category: Category
+}
+
+type Author {
+  id: ID
+  firstName: String
+  lastName: String
+}
+
+type Category {
+  id: ID
+  type: String
+  description: String
+}

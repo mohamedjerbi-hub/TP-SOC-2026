@@ -1,0 +1,18 @@
+# Build Maven / Java
+**/target/
+*.class
+*.ctxt
+hs_err_pid*
+
+# IDE & éditeurs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
